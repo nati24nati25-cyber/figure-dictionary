@@ -784,7 +784,7 @@ def show_entry_details(entry, images_dir="images", audio_dir="audio"):
             if image_path:
                 st.markdown("### 🖼️ Illustration")
                 if image_path.lower().endswith(".gif"):
-                    show_gif(image_path, width=250)
+                    show_gif(image_path, width=400)
                 else:
                     st.image(image_path, width=250)
 
