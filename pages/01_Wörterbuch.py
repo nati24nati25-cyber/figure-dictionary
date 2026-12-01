@@ -206,7 +206,6 @@ def parse_entry(line):
         extra = rest
 
     image_name = ""
-    video_name = ""
     cleaned_extra = []
 
     for item in reversed(extra):
@@ -216,8 +215,6 @@ def parse_entry(line):
             (".jpg", ".jpeg", ".png", ".gif", ".webp")
         ):
             image_name = item_stripped
-        elif item_stripped.lower().endswith(".mp4"):
-            video_name = item_stripped
         else:
             cleaned_extra.insert(0, item)
 
@@ -277,7 +274,6 @@ def parse_entry(line):
         "translation": translation,
         "cases": cases,
         "image": image_name,
-        "video": video_name,
         "sections": sections,
         "cross_refs": cross_refs,
         "is_noun": is_noun,
@@ -589,7 +585,6 @@ def show_entry_details(entry, images_dir="images", audio_dir="audio"):
     sections = entry["sections"]
     is_noun = entry["is_noun"]
     image_name = entry["image"]
-    video_name = entry.get("video", "")
     abbreviation = entry.get("abbr")
 
     # Произношение отображается над грамматикой
@@ -765,19 +760,11 @@ def show_entry_details(entry, images_dir="images", audio_dir="audio"):
         if image_path is None:
             image_path = find_image_by_word(word, images_dir)
 
-    video_path = None
-    if video_name:
-        candidate = os.path.join(images_dir, video_name)
-        if os.path.exists(candidate):
-            video_path = candidate
-
-    if image_path or video_path:
+    if image_path:
         media_key = f"show_media_{normalize_word(word)}"
         button_key = f"show_media_button_{normalize_word(word)}"
-        if st.button(
-            "🖼️ Illustration / Video anzeigen",
-            key=button_key,
-        ):
+        
+        if st.button("🖼️ Illustration anzeigen",key=button_key,):
             st.session_state[media_key] = True
 
         if st.session_state.get(media_key, False):
@@ -786,7 +773,7 @@ def show_entry_details(entry, images_dir="images", audio_dir="audio"):
                 if image_path.lower().endswith(".gif"):
                     show_gif(image_path, width=400)
                 else:
-                    st.image(image_path, width=250)
+                    st.image(image_path, width=300)
 
             if video_path:
                 st.markdown("### 🎬 Video")
