@@ -191,14 +191,18 @@ def parse_entry(line):
         extra = rest
 
     image_name = ""
+    video_name = ""
     cleaned_extra = []
 
     for item in reversed(extra):
         item_stripped = item.strip()
+
         if item_stripped.lower().endswith(
             (".jpg", ".jpeg", ".png", ".gif", ".webp")
         ):
             image_name = item_stripped
+        elif item_stripped.lower().endswith(".mp4"):
+            video_name = item_stripped
         else:
             cleaned_extra.insert(0, item)
 
@@ -257,6 +261,7 @@ def parse_entry(line):
         "translation": translation,
         "cases": cases,
         "image": image_name,
+        "video": video_name,
         "sections": sections,
         "cross_refs": cross_refs,
         "is_noun": is_noun,
@@ -568,6 +573,7 @@ def show_entry_details(entry, images_dir="images", audio_dir="audio"):
     sections = entry["sections"]
     is_noun = entry["is_noun"]
     image_name = entry["image"]
+    video_name = entry.get("video", "")
     abbreviation = entry.get("abbr")
 
     # Произношение отображается над грамматикой
@@ -628,7 +634,11 @@ def show_entry_details(entry, images_dir="images", audio_dir="audio"):
             else:
                 st.image(image_path, width=250)
 
-    
+    if video_name:
+        video_path = os.path.join(images_dir, video_name)
+        if os.path.exists(video_path):
+            st.markdown("### 🎬 Video")
+            st.video(video_path)
 
     if sections:
         st.markdown("### ℹ️ Zusätzliche Informationen (Beispiele etc.)")
