@@ -10,14 +10,19 @@ from source_urls import SOURCE_URLS
 
 CITATION_RE = re.compile(r"[[][^][|]+?[]][|]")
 
+
 # ---------- Фон всей страницы: banner1.jpg (лёд по бокам) ----------
 def set_page_background(path):
     try:
         with open(path, "rb") as f:
             b64 = base64.b64encode(f.read()).decode()
     except FileNotFoundError:
-        st.warning(f"⚠️ Не найден файл фона: {path}. Проверь, что он лежит в корне репозитория.")
+        st.warning(
+            f"⚠️ Не найден файл фона: {path}. "
+            "Проверь, что он лежит в корне репозитория."
+        )
         return
+
     st.markdown(
         f"""
         <style>
@@ -38,17 +43,16 @@ def set_page_background(path):
         unsafe_allow_html=True,
     )
 
-set_page_background("banner1.jpg")
 
+set_page_background("banner1.jpg")
 
 
 col1, _ = st.columns([1, 5])
 with col1:
     if st.button("🔙 Zur Startseite / Назад на главную", type="secondary"):
         st.switch_page("Startseite.py")
+
 st.divider()
-
-
 
 
 CATEGORIES = [
@@ -71,13 +75,17 @@ CATEGORIES = [
 def normalize_word(word):
     return word.strip().casefold()
 
+
 def build_highlight_pattern(word, grammar):
     """Собирает регулярку для подсветки любых форм глагола в примере."""
-    prefixes = ["ab", "an", "auf", "aus", "bei", "ein", "mit", "nach",
-                "vor", "zu", "weg", "zurück", "her", "hoch", "empor", "um"]
+    prefixes = [
+        "ab", "an", "auf", "aus", "bei", "ein", "mit", "nach",
+        "vor", "zu", "weg", "zurück", "her", "hoch", "empor", "um",
+    ]
 
     word_lower = word.lower()
     prefix = None
+
     for p in prefixes:
         if word_lower.startswith(p) and len(word_lower) > len(p):
             prefix = p
@@ -89,30 +97,32 @@ def build_highlight_pattern(word, grammar):
     )
 
     forms = {word}
-    word_lower = word.lower()
+
     if word_lower.endswith(" (sich)"):
         stem = word_lower[:-7].strip()
         forms.add("sich")
         forms.add(stem)
         forms.add(f"sich {stem}")
-    
+
     if prefix:
         base_form = word_lower[len(prefix):]
         forms.add(base_form)
-        
 
     if grammar:
         match = re.search(r"\((.*?)\)", grammar)
         if match:
             saw_separated = False
+
             for part in match.group(1).split(","):
                 part = aux_re.sub("", part.strip())
                 if not part:
                     continue
+
                 forms.add(part)
 
                 if prefix:
                     tokens = part.split()
+
                     if tokens[-1].lower() == prefix:
                         stem_part = " ".join(tokens[:-1])
                         forms.add(stem_part)
@@ -129,7 +139,11 @@ def build_highlight_pattern(word, grammar):
         if form_lower.endswith("en") and len(form_lower) > 5:
             forms.add(form[:-2])
 
-    pieces = sorted({re.escape(f) for f in forms if f}, key=len, reverse=True)
+    pieces = sorted(
+        {re.escape(f) for f in forms if f},
+        key=len,
+        reverse=True,
+    )
 
     short_endings = r"(?:est|end|ete|ten|tet|st|te|en|et|t|n|e)?"
 
@@ -148,7 +162,7 @@ def parse_entry(line):
     if len(fields) < 3:
         return None
 
-    word = fields[0]  
+    word = fields[0]
     pos_raw = fields[1]
 
     if re.search(r"[\u0400-\u04FF]", fields[2]):
@@ -158,6 +172,7 @@ def parse_entry(line):
     else:
         if len(fields) < 4:
             return None
+
         grammar_raw = fields[2]
         translation = fields[3]
         rest = fields[4:]
@@ -213,7 +228,8 @@ def parse_entry(line):
     current_text = []
 
     rubric_pattern = re.compile(
-        r"^(Definition|Herkunft|Beispiel des Gebrauchs|Bedeutungsverwandte Wörter):\s*(.*)$",
+        r"^(Definition|Herkunft|Beispiel des Gebrauchs|"
+        r"Bedeutungsverwandte Wörter):\s*(.*)$",
         re.IGNORECASE,
     )
 
@@ -616,30 +632,6 @@ def show_entry_details(entry, images_dir="images", audio_dir="audio"):
             else:
                 st.markdown(f"**{word}**: {clean_type}")
 
-    if not abbreviation:
-        image_path = None
-
-        if image_name:
-            candidate = os.path.join(images_dir, image_name)
-            if os.path.exists(candidate):
-                image_path = candidate
-
-        if image_path is None:
-            image_path = find_image_by_word(word, images_dir)
-
-        if image_path:
-            st.markdown("### 🖼️ Illustration")
-            if image_path.lower().endswith(".gif"):
-                show_gif(image_path, width=250)
-            else:
-                st.image(image_path, width=250)
-
-    if video_name:
-        video_path = os.path.join(images_dir, video_name)
-        if os.path.exists(video_path):
-            st.markdown("### 🎬 Video")
-            st.video(video_path)
-
     if sections:
         st.markdown("### ℹ️ Zusätzliche Informationen (Beispiele etc.)")
 
@@ -651,26 +643,26 @@ def show_entry_details(entry, images_dir="images", audio_dir="audio"):
 
             if key == "Beispiel des Gebrauchs":
                 word_escaped = html.escape(word)
-                
-                # 1. Заголовок
+
                 st.markdown(
                     f'<p style="margin-bottom: 0.25rem;">'
-                    f"<strong>Verwendungsbeispiel für ›{word_escaped}‹</strong></p>",
+                    f"<strong>Verwendungsbeispiel für "
+                    f"›{word_escaped}‹</strong></p>",
                     unsafe_allow_html=True,
                 )
-                
+
                 grammar = entry.get("grammar", "")
                 pattern = build_highlight_pattern(word, grammar)
 
-                # 2. Сначала вырезаем источник из текста, чтобы он не попал в подсветку
-                match_source = re.search(r'\s*(\[.*?\])\s*$', text)
+                # Вырезаем источник из текста, чтобы он не попал в подсветку
+                match_source = re.search(r"\s*(\[.*?\])\s*$", text)
                 source_text = ""
                 display_text = text
 
                 if match_source:
-                    source_text = match_source.group(1)                # [Witte, ...]
-                    display_text = text[:match_source.start()].strip()  # пример БЕЗ источника
-                    
+                    source_text = match_source.group(1)
+                    display_text = text[:match_source.start()].strip()
+
                     source_url = SOURCE_URLS.get(source_text)
                     if source_url:
                         source_html = (
@@ -678,40 +670,35 @@ def show_entry_details(entry, images_dir="images", audio_dir="audio"):
                             f' style="color: #666; text-decoration: none;'
                             f' transition: color 0.2s;">'
                             f'{html.escape(source_text)}</a>'
-                            f'<style>'
-                            f'a[href]:hover {{ color: #333; }}'
-                            f'</style>'
+                            f'<style>a[href]:hover {{ color: #333; }}</style>'
                         )
                     else:
                         source_html = html.escape(source_text)
 
-                # 3. Подсветка ТОЛЬКО для display_text (без источника)
                 beispiel_hl = re.sub(
                     pattern,
-                    r'<span style="font-weight: bold; font-style: italic;">\1</span>',
+                    r'<span style="font-weight: bold; '
+                    r'font-style: italic;">\1</span>',
                     display_text,
                     flags=re.IGNORECASE,
                 )
 
-                
-                # Так между ними не будет никакого вертикального отступа — они будут как одна строка
                 if source_text:
-                # Источник идёт сразу после точки, мелким серым шрифтом
                     st.markdown(
                         f'<p style="text-align: justify; line-height: 1.4;">'
                         f'<span style="font-style: italic;">{beispiel_hl}</span>'
-                        f'<span style="font-size: 0.85rem; color: #666; margin-left: 0.5rem;">{source_html}</span>'
-                        f'</p>',
+                        f'<span style="font-size: 0.85rem; color: #666; '
+                        f'margin-left: 0.5rem;">{source_html}</span>'
+                        f"</p>",
                         unsafe_allow_html=True,
                     )
                 else:
-                # Если источника нет — просто пример
                     st.markdown(
                         f'<p style="text-align: justify; line-height: 1.4;">'
-                        f'<span style="font-style: italic;">{beispiel_hl}</span></p>',
+                        f'<span style="font-style: italic;">'
+                        f"{beispiel_hl}</span></p>",
                         unsafe_allow_html=True,
                     )
-                    
             else:
                 title = html.escape(key)
                 st.markdown(
@@ -765,6 +752,45 @@ def show_entry_details(entry, images_dir="images", audio_dir="audio"):
                         st.session_state["active_entry_key"] = target_key
                 else:
                     st.caption(f"{reference} — Eintrag nicht найден")
+
+    # Медиа: показываем только после нажатия кнопки
+    image_path = None
+
+    if not abbreviation:
+        if image_name:
+            candidate = os.path.join(images_dir, image_name)
+            if os.path.exists(candidate):
+                image_path = candidate
+
+        if image_path is None:
+            image_path = find_image_by_word(word, images_dir)
+
+    video_path = None
+    if video_name:
+        candidate = os.path.join(images_dir, video_name)
+        if os.path.exists(candidate):
+            video_path = candidate
+
+    if image_path or video_path:
+        media_key = f"show_media_{normalize_word(word)}"
+
+        if st.button(
+            "🖼️ Illustration / Video anzeigen",
+            key=media_key,
+        ):
+            st.session_state[media_key] = True
+
+        if st.session_state.get(media_key, False):
+            if image_path:
+                st.markdown("### 🖼️ Illustration")
+                if image_path.lower().endswith(".gif"):
+                    show_gif(image_path, width=250)
+                else:
+                    st.image(image_path, width=250)
+
+            if video_path:
+                st.markdown("### 🎬 Video")
+                st.video(video_path)
 
 
 @st.dialog(" ", width="large")
@@ -922,3 +948,5 @@ for tab, category_name in zip(tabs, tab_names):
                         entry,
                         button_key=f"details_{category_name}_{idx}",
                     )
+
+
