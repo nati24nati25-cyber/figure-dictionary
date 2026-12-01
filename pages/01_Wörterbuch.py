@@ -775,10 +775,6 @@ def show_entry_details(entry, images_dir="images", audio_dir="audio"):
                 else:
                     st.image(image_path, width=300)
 
-            if video_path:
-                st.markdown("### 🎬 Video")
-                st.video(video_path)
-
 
 @st.dialog(" ", width="large")
 def open_entry_dialog():
