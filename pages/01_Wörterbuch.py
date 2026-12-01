@@ -773,10 +773,10 @@ def show_entry_details(entry, images_dir="images", audio_dir="audio"):
 
     if image_path or video_path:
         media_key = f"show_media_{normalize_word(word)}"
-
+        button_key = f"show_media_button_{normalize_word(word)}"
         if st.button(
             "🖼️ Illustration / Video anzeigen",
-            key=media_key,
+            key=button_key,
         ):
             st.session_state[media_key] = True
 
