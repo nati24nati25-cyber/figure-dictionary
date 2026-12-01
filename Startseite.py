@@ -90,7 +90,7 @@ if lang == "Deutsch":
         Ein Projekt für alle, die den Eiskunstlauf auf Deutsch und Russisch
         verstehen wollen. In diesem Wörterbuch findest du **240 Einträge**
         aus 13 Kategorien — von **Sprüngen** und **Pirouetten** bis zum
-        **Paarlauf** und **Richterlexikon**. Jedes Wort wird mit Übersetzung
+        **Richterlexikon** und **Zubehör**. Jedes Wort wird mit Übersetzung
         und Grammatik erklärt.
         """
     )
