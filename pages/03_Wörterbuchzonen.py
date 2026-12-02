@@ -81,7 +81,7 @@ with tab_de:
         | 5 | **Illustration** |axel.jpg |
         | 6 | **Definition** | von der Außenkante des linken Fußes vorwärts ausgeführter Sprung, bei dem der Läufer bzw. die Läuferin nach einer Umdrehung rückwärtslaufend mit der Außenkante des rechten Fußes wieder aufsetzt |
         | 7 | **Herkunft** | nach dem norwegischen Eiskunstläufer Axel Paulsen |
-        | 8 | **Beispiel des Gebrauchs** | „Der Axel wird vorwärts von der Außenkante des linken Fußes abgesprungen. Später zeigte er noch vier weitere Dreifache, nur der zweite Axel wurde nur einfach.“ |
+        | 8 | **Beispiel des Gebrauchs** | „Bis heute gilt der Axel als der schwierigste aller Grundsprünge.“ |
         | 9 | **Bedeutungsverwandte Wörter** | Doppelaxel, Dreifachaxel, Vierfachaxel |
         """)
 
@@ -116,7 +116,7 @@ with tab_de:
         | 2 | **Grammatische Angaben** | Adjektiv |
         | 3 | **Übersetzung** | тройной (в три оборота) |
         | 4 | **Definition** | mit 3 Umdrehungen |
-        | 5 | **Beispiel des Gebrauchs** | „Die Weltmeisterin aus Russland stand zu Beginn des Programms zwei exzellente Vierfach-Flip, einmal in Kombination mit dem dreifachen Toeloop.“ |
+        | 5 | **Beispiel des Gebrauchs** | „Wer den dreifachen Axel beherrscht, sollte auch Flughöhe und Drehfähigkeit zur Ausführung des vierfachen Toeloops haben.“ |
         """)
 
     with st.expander("✅ Beispiel 5: partizipiales Adjektiv — „gestanden“"):
@@ -179,7 +179,7 @@ with tab_ru:
         | 5 | **Illustration** |axel.jpg |
         | 6 | **Definition** | von der Außenkante des linken Fußes vorwärts ausgeführter Sprung, bei dem der Läufer bzw. die Läuferin nach einer Umdrehung rückwärtslaufend mit der Außenkante des rechten Fußes wieder aufsetzt |
         | 7 | **Herkunft** | nach dem norwegischen Eiskunstläufer Axel Paulsen |
-        | 8 | **Beispiel des Gebrauchs** | „Der Axel wird vorwärts von der Außenkante des linken Fußes abgesprungen. Später zeigte er noch vier weitere Dreifache, nur der zweite Axel wurde nur einfach.“ |
+        | 8 | **Beispiel des Gebrauchs** | „Bis heute gilt der Axel als der schwierigste aller Grundsprünge.“ |
         | 9 | **Bedeutungsverwandte Wörter** | Doppelaxel, Dreifachaxel, Vierfachaxel |
         """)
 
@@ -214,7 +214,7 @@ with tab_ru:
         | 2 | **Grammatische Angaben** | Adjektiv |
         | 3 | **Übersetzung** | тройной (в три оборота) |
         | 4 | **Definition** | mit 3 Umdrehungen |
-        | 5 | **Beispiel des Gebrauchs** | „Die Weltmeisterin aus Russland stand zu Beginn des Programms zwei exzellente Vierfach-Flip, einmal in Kombination mit dem dreifachen Toeloop.“ |
+        | 5 | **Beispiel des Gebrauchs** | „Wer den dreifachen Axel beherrscht, sollte auch Flughöhe und Drehfähigkeit zur Ausführung des vierfachen Toeloops haben.“ |
         """)
 
     with st.expander("✅ Пример 5: partizipiales Adjektiv — «gestanden»"):
