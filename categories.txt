@@ -337,6 +337,7 @@ Ausgleichsschritt | Richterlexikon
 Basiswert | Richterlexikon
 Eislauffähigkeit | Richterlexikon
 Fehlversuch | Richterlexikon
+Flutz | Richterlexikon
 Gesamtpunktzahl | Richterlexikon
 Komponentenwertung | Richterlexikon
 Komposition | Richterlexikon
