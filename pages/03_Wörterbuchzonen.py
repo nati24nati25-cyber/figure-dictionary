@@ -126,7 +126,7 @@ with tab_de:
         | 1 | **Stichwort** | gestanden |
         | 2 | **Grammatische Angaben** | partizipiales Adjektiv, pp. |
         | 3 | **Übersetzung** | выстоянный, получившийся (прыжок) |
-        | 4 | **Beispiel des Gebrauchs** | „Er zeigte fünf Vierfache, drei davon waren sauber gestanden, bei den anderen beiden fiel er.“ |
+        | 4 | **Beispiel des Gebrauchs** | „Nachdem ich den Vierfach-Lutz und den Vierfach-Flip gestanden und den Dreifach-Axel gemacht hatte – das waren die drei wichtigsten Elemente – habe ich beim Rittberger ein wenig die Konzentration verloren.“ |
         | 5 | **Bedeutungsverwandte Wörter** | Toeloop, Flip, Lutz *(vgl. analoge pp.-Markierung bei getippt, gestreckt, gespreizt)* |
         """)
 
@@ -224,7 +224,7 @@ with tab_ru:
         | 1 | **Stichwort** | gestanden |
         | 2 | **Grammatische Angaben** | partizipiales Adjektiv, pp. |
         | 3 | **Übersetzung** | выстоянный, получившийся (прыжок) |
-        | 4 | **Beispiel des Gebrauchs** | „Er zeigte fünf Vierfache, drei davon waren sauber gestanden, bei den anderen beiden fiel er.“ |
+        | 4 | **Beispiel des Gebrauchs** | „Nachdem ich den Vierfach-Lutz und den Vierfach-Flip gestanden und den Dreifach-Axel gemacht hatte – das waren die drei wichtigsten Elemente – habe ich beim Rittberger ein wenig die Konzentration verloren.“ |
         | 5 | **Bedeutungsverwandte Wörter** | Toeloop, Flip, Lutz *(ср. аналогичную помету pp. у слов getippt, gestreckt, gespreizt)* |
         """)
 
