@@ -343,6 +343,7 @@ Komponentenwertung | Richterlexikon
 Komposition | Richterlexikon
 Kostümverstoß | Richterlexikon
 Präsentation | Richterlexikon
+Punkt | Richterlexikon
 Unterrotation | Richterlexikon
 Wertungsprotokoll | Richterlexikon
 Zeitverletzung | Richterlexikon
