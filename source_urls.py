@@ -131,4 +131,6 @@ SOURCE_URLS = {
         "https://dewiki.de/Lexikon/Paarlauf",
     "[salsa-und-tango.de, Eiskunstlauf, Sprünge]":
         "https://www.salsa-und-tango.de/eiskunstlauf-magazin/spruenge/",
+    "[sn.at, synchron, 2026]":
+        "https://www.sn.at/sport/mixed/so-geht-synchron-eiskunstlauf-die-elemente-der-kunst-am-eis-art-644879",
 }
