@@ -30,6 +30,8 @@ SOURCE_URLS = {
         "https://www.eislauf-union.de/de/media1/pressemitteilungen/1314-genrikh-gartung-qualifiziert-beim-wm-deb%C3%BCt-f%C3%BCrs-finale",
     "[Eislauf-Union, Gartung, Olympia-Quota, 2026]":
         "https://www.eislauf-union.de/de/media1/pressemitteilungen/1222-genrikh-gartung-verpasst-olympia-quotenplatz-bei-senioren-deb%C3%BCt",
+    "[Eislauf-Union, Hocke/Kunkel, Grand Prix de France,2026]":
+        "https://eislauf-union.de/de/media1/news/1391-annika-hocke-robert-kunkel-bei-grand-prix-de-france-nach-kurzprogramm-starke-dritte?jsn_mobilize_preview=19522472",
     "[Eiskunstlaufblog(aufwarmubungen), Undine, 2024]":
         "https://eiskunstlaufblog.de/aufwarmubungen-eiskunstlauf/",
     "[Eislauf-Union, Gartung, WM-Premiere, 2026]":
