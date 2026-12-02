@@ -129,4 +129,6 @@ SOURCE_URLS = {
         "https://www.wiehl.de/aktuelles/nachrichten/2417-eiskunstlauf-zwei-wiehlerinnen-unter.html",
     "[dewiki.de, paarlauf]":
         "https://dewiki.de/Lexikon/Paarlauf",
+    "[salsa-und-tango.de, Eiskunstlauf, Sprünge]":
+        "https://www.salsa-und-tango.de/eiskunstlauf-magazin/spruenge/",
 }
