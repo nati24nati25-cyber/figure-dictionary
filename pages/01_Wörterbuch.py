@@ -710,10 +710,11 @@ def show_entry_details(entry, images_dir="images", audio_dir="audio"):
 
     cross_refs = entry.get("cross_refs", [])
 
-    if abbreviation:
-        st.markdown("### 🔗 Vollständiger Eintrag")
-    else:
-        st.markdown("### 🔗 Bedeutungsverwandte Wörter")
+    if cross_refs:
+        if abbreviation:
+            st.markdown("### 🔗 Vollständiger Eintrag")
+        else:
+            st.markdown("### 🔗 Bedeutungsverwandte Wörter")
 
         st.markdown(
             """
