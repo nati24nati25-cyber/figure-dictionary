@@ -8,6 +8,7 @@ Abwärmen | Technik
 Auftritt | Technik
 Aufwärmen | Technik
 ausführen | Technik
+Auslauf | Technik
 auslaufen |Technik
 ausstrecken | Technik
 auswärts | Technik
