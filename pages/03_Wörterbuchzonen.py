@@ -111,7 +111,7 @@ with tab_de:
         artikel_tabelle([
             ("Stichwort", "Axel, der"),
             ("Übersetzung", "аксель"),
-            ("Aussprache 🔊", "🔊 axel.mp3"),
+            ("Aussprache 🔊", "axel.mp3"),
             ("📊 Grammatik / Form",
                 "der Axel: Substantiv (Maskulinum)"
                 "<table class=\"dekl\">"
@@ -129,14 +129,14 @@ with tab_de:
                 "<b>Verwendungsbeispiel für ›Axel‹:</b> „Bis heute gilt der Axel als der "
                 "schwierigste aller Grundsprünge.“"),
             ("🔗 Bedeutungsverwandte Wörter", "Doppelaxel, Dreifachaxel, Vierfachaxel"),
-            ("Illustration", "axel.jpg"),
+            ("🖼️ Illustration", "axel.jpg"),
         ])
 
     with st.expander("🏃 Beispiel 2: Verb — „abheben“"):
         artikel_tabelle([
             ("Stichwort", "abheben"),
             ("Übersetzung", "отрываться от льда"),
-            ("Aussprache 🔊", "🔊 abheben.mp3"),
+            ("Aussprache 🔊", "abheben.mp3"),
             ("📊 Grammatik / Form", "starkes Verb (hebt ab, hob ab, hat abgehoben), vi."),
             ("ℹ️ Zusätzliche Informationen (Beispiele etc.)",
                 "<b>Definition:</b> sich in die Luft erheben<br><br>"
@@ -149,7 +149,7 @@ with tab_de:
         artikel_tabelle([
             ("Stichwort", "auswärts"),
             ("Übersetzung", "наружу, на наружном ребре"),
-            ("Aussprache 🔊", "🔊 auswärts.mp3"),
+            ("Aussprache 🔊", "auswärts.mp3"),
             ("📊 Grammatik / Form", "Adverb"),
             ("ℹ️ Zusätzliche Informationen (Beispiele etc.)",
                 "<b>Definition:</b> Lauf auf der Außenkante<br><br>"
@@ -162,7 +162,7 @@ with tab_de:
         artikel_tabelle([
             ("Stichwort", "dreifach"),
             ("Übersetzung", "тройной, в три оборота"),
-            ("Aussprache 🔊", "🔊 dreifach.mp3"),
+            ("Aussprache 🔊", "dreifach.mp3"),
             ("📊 Grammatik / Form", "Adjektiv"),
             ("ℹ️ Zusätzliche Informationen (Beispiele etc.)",
                 "<b>Definition:</b> mit 3 Umdrehungen<br><br>"
@@ -175,7 +175,7 @@ with tab_de:
         artikel_tabelle([
             ("Stichwort", "gestanden"),
             ("Übersetzung", "выстоянный, получившийся (прыжок)"),
-            ("Aussprache 🔊", "🔊 gestanden.mp3"),
+            ("Aussprache 🔊", "gestanden.mp3"),
             ("📊 Grammatik / Form", "partizipiales Adjektiv, pp."),
             ("ℹ️ Zusätzliche Informationen (Beispiele etc.)",
                 "<b>Definition:</b> die Landung auf einem Fuß durchgeführt ist<br><br>"
@@ -240,7 +240,7 @@ with tab_ru:
         artikel_tabelle([
             ("Stichwort", "Axel, der"),
             ("Übersetzung", "аксель"),
-            ("Aussprache 🔊", "🔊 axel.mp3"),
+            ("Aussprache 🔊", "axel.mp3"),
             ("📊 Grammatik / Form",
                 "der Axel: Substantiv (Maskulinum)"
                 "<table class=\"dekl\">"
@@ -258,14 +258,14 @@ with tab_ru:
                 "<b>Verwendungsbeispiel für ›Axel‹:</b> „Bis heute gilt der Axel als der "
                 "schwierigste aller Grundsprünge.“"),
             ("🔗 Bedeutungsverwandte Wörter", "Doppelaxel, Dreifachaxel, Vierfachaxel"),
-            ("Illustration", "axel.jpg"),
+            ("🖼️ Illustration", "axel.jpg"),
         ])
 
     with st.expander("🏃 Пример 2: Verb — «abheben»"):
         artikel_tabelle([
             ("Stichwort", "abheben"),
             ("Übersetzung", "отрываться от льда"),
-            ("Aussprache 🔊", "🔊 abheben.mp3"),
+            ("Aussprache 🔊", "abheben.mp3"),
             ("📊 Grammatik / Form", "starkes Verb (hebt ab, hob ab, hat abgehoben), vi."),
             ("ℹ️ Zusätzliche Informationen (Beispiele etc.)",
                 "<b>Definition:</b> sich in die Luft erheben<br><br>"
@@ -278,7 +278,7 @@ with tab_ru:
         artikel_tabelle([
             ("Stichwort", "auswärts"),
             ("Übersetzung", "наружу, на наружном ребре"),
-            ("Aussprache 🔊", "🔊 auswärts.mp3"),
+            ("Aussprache 🔊", "auswärts.mp3"),
             ("📊 Grammatik / Form", "Adverb"),
             ("ℹ️ Zusätzliche Informationen (Beispiele etc.)",
                 "<b>Definition:</b> Lauf auf der Außenkante<br><br>"
@@ -291,7 +291,7 @@ with tab_ru:
         artikel_tabelle([
             ("Stichwort", "dreifach"),
             ("Übersetzung", "тройной (в три оборота)"),
-            ("Aussprache 🔊", "🔊 dreifach.mp3"),
+            ("Aussprache 🔊", "dreifach.mp3"),
             ("📊 Grammatik / Form", "Adjektiv"),
             ("ℹ️ Zusätzliche Informationen (Beispiele etc.)",
                 "<b>Definition:</b> mit 3 Umdrehungen<br><br>"
@@ -304,7 +304,7 @@ with tab_ru:
         artikel_tabelle([
             ("Stichwort", "gestanden"),
             ("Übersetzung", "выстоянный, получившийся (прыжок)"),
-            ("Aussprache 🔊", "🔊 gestanden.mp3"),
+            ("Aussprache 🔊", "gestanden.mp3"),
             ("📊 Grammatik / Form", "partizipiales Adjektiv, pp."),
             ("ℹ️ Zusätzliche Informationen (Beispiele etc.)",
                 "<b>Definition:</b> die Landung auf einem Fuß durchgeführt ist<br><br>"
