@@ -46,12 +46,21 @@ st.divider()
 # ---------------------------------------------------------------
 st.title("📚 Wörterbuchzonen und Markierungen / Словарные зоны и пометы")
 
+
 st.markdown(
     """
+    <div style="text-align: justify;">
     Diese Seite zeigt, wie ein Wörterbuchartikel aufgebaut ist, welche Zonen
     er enthält und welche Markierungen im Wörterbuch verwendet werden.
     Alle Beispiele stammen direkt aus der Datenbasis des Wörterbuchs.
-    """
+    </div>
+    <div style="text-align: justify; margin-top: 0.5rem;">
+    На этой странице показано, как устроена словарная статья: из каких зон она состоит
+    и какие пометы используются в словаре. Все примеры взяты непосредственно из
+    словарной базы данных.
+    </div>
+    """,
+    unsafe_allow_html=True,
 )
 
 tab_de, tab_ru = st.tabs(["🇩🇪 Deutsch", "🇷🇺 Русский"])
