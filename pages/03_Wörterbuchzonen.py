@@ -56,6 +56,36 @@ st.markdown(
 
 tab_de, tab_ru = st.tabs(["🇩🇪 Deutsch", "🇷🇺 Русский"])
 
+# ---------- Вспомогательная функция: статья как единая таблица ----------
+def artikel_tabelle(zeilen):
+    """zeilen — список пар (зона, html-содержимое). Рендерит статью одной таблицей."""
+    html = """
+    <style>
+    .artikel-tabelle, .artikel-tabelle table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 0.95rem;
+    }
+    .artikel-tabelle td, .artikel-tabelle th {
+        border: 1px solid rgba(128,128,128,0.4);
+        padding: 8px 12px;
+        vertical-align: top;
+    }
+    .artikel-tabelle td:first-child {
+        width: 32%;
+        font-weight: 600;
+    }
+    .artikel-tabelle .dekl td {
+        padding: 4px 10px;
+    }
+    </style>
+    <table class="artikel-tabelle">
+    """
+    for zone, inhalt in zeilen:
+        html += f"<tr><td>{zone}</td><td>{inhalt}</td></tr>"
+    html += "</table>"
+    st.markdown(html, unsafe_allow_html=True)
+
 # ===============================================================
 # НЕМЕЦКАЯ ВЕРСИЯ (первая)
 # ===============================================================
@@ -75,153 +105,82 @@ with tab_de:
     """)
 
     with st.expander("🧊 Beispiel 1: Substantiv — „Axel“", expanded=True):
-        st.markdown("""
-        | Zone | Inhalt im Artikel „Axel“ |
-        | --- | --- |
-        | **Stichwort** | Axel, der |
-        | **Übersetzung** | аксель |
-        | **Aussprache** 🔊 | 🔊 axel.mp3 |
-        """)
-
-        st.markdown("""
-        📊 **Grammatik / Form**
-
-        der Axel: Substantiv (Maskulinum)
-        """)
-
-        st.markdown("""
-        | Kasus | Sing. | Pl. |
-        | --- | --- | --- |
-        | **Nom.** | der Axel | die Axel |
-        | **Gen.** | des Axels | der Axel |
-        | **Dat.** | dem Axel | den Axeln |
-        | **Akk.** | den Axel | die Axel |
-        """)
-
-        st.markdown("""
-        ℹ️ **Zusätzliche Informationen (Beispiele etc.)**
-
-        **Definition:** von der Außenkante des linken Fußes vorwärts ausgeführter Sprung,
-        bei dem der Läufer bzw. die Läuferin nach einer Umdrehung rückwärtslaufend mit der
-        Außenkante des rechten Fußes wieder aufsetzt
-
-        **Herkunft:** nach dem norwegischen Eiskunstläufer Axel Paulsen
-
-        **Verwendungsbeispiel für ›Axel‹:** „Bis heute gilt der Axel als der schwierigste
-        aller Grundsprünge.“
-        """)
-
-        st.markdown("""
-        | Zone | Inhalt im Artikel „Axel“ |
-        | --- | --- |
-        | **🔗 Bedeutungsverwandte Wörter** | Doppelaxel, Dreifachaxel, Vierfachaxel |
-        | **🖼️ Illustration** | axel.jpg |
-        """)
+        artikel_tabelle([
+            ("Stichwort", "Axel, der"),
+            ("Übersetzung", "аксель"),
+            ("Aussprache 🔊", "🔊 axel.mp3"),
+            ("📊 Grammatik / Form",
+                "der Axel: Substantiv (Maskulinum)"
+                "<table class=\"dekl\">"
+                "<tr><th>Kasus</th><th>Sing.</th><th>Pl.</th></tr>"
+                "<tr><td><b>Nom.</b></td><td>der Axel</td><td>die Axel</td></tr>"
+                "<tr><td><b>Gen.</b></td><td>des Axels</td><td>der Axel</td></tr>"
+                "<tr><td><b>Dat.</b></td><td>dem Axel</td><td>den Axeln</td></tr>"
+                "<tr><td><b>Akk.</b></td><td>den Axel</td><td>die Axel</td></tr>"
+                "</table>"),
+            ("ℹ️ Zusätzliche Informationen (Beispiele etc.)",
+                "<b>Definition:</b> von der Außenkante des linken Fußes vorwärts ausgeführter "
+                "Sprung, bei dem der Läufer bzw. die Läuferin nach einer Umdrehung "
+                "rückwärtslaufend mit der Außenkante des rechten Fußes wieder aufsetzt<br><br>"
+                "<b>Herkunft:</b> nach dem norwegischen Eiskunstläufer Axel Paulsen<br><br>"
+                "<b>Verwendungsbeispiel für ›Axel‹:</b> „Bis heute gilt der Axel als der "
+                "schwierigste aller Grundsprünge.“"),
+            ("🔗 Bedeutungsverwandte Wörter", "Doppelaxel, Dreifachaxel, Vierfachaxel"),
+            ("Illustration", "axel.jpg"),
+        ])
 
     with st.expander("🏃 Beispiel 2: Verb — „abheben“"):
-        st.markdown("""
-        | Zone | Inhalt im Artikel „abheben“ |
-        | --- | --- |
-        | **Stichwort** | abheben |
-        | **Übersetzung** | отрываться от льда |
-        | **Aussprache** 🔊 | 🔊 abheben.mp3 |
-        """)
-
-        st.markdown("""
-        📊 **Grammatik / Form**
-
-        starkes Verb (hebt ab, hob ab, hat abgehoben), vi.
-        """)
-
-        st.markdown("""
-        ℹ️ **Zusätzliche Informationen (Beispiele etc.)**
-
-        **Definition:** sich in die Luft erheben
-
-        **Verwendungsbeispiel für ›abheben‹:** „Durch energische Kniestreckung heben
-        Spitzenschritte vom Eis ab, werden zu Hüpfern oder gar kleinen Sprüngen.“
-        """)
+        artikel_tabelle([
+            ("Stichwort", "abheben"),
+            ("Übersetzung", "отрываться от льда"),
+            ("Aussprache 🔊", "🔊 abheben.mp3"),
+            ("📊 Grammatik / Form", "starkes Verb (hebt ab, hob ab, hat abgehoben), vi."),
+            ("ℹ️ Zusätzliche Informationen (Beispiele etc.)",
+                "<b>Definition:</b> sich in die Luft erheben<br><br>"
+                "<b>Verwendungsbeispiel für ›abheben‹:</b> „Durch energische Kniestreckung "
+                "heben Spitzenschritte vom Eis ab, werden zu Hüpfern oder gar kleinen "
+                "Sprüngen.“"),
+        ])
 
     with st.expander("↔️ Beispiel 3: Adverb — „auswärts“"):
-        st.markdown("""
-        | Zone | Inhalt im Artikel „auswärts“ |
-        | --- | --- |
-        | **Stichwort** | auswärts |
-        | **Übersetzung** | наружу, на наружном ребре |
-        | **Aussprache** 🔊 | 🔊 auswärts.mp3 |
-        """)
-
-        st.markdown("""
-        📊 **Grammatik / Form**
-
-        Adverb
-        """)
-
-        st.markdown("""
-        ℹ️ **Zusätzliche Informationen (Beispiele etc.)**
-
-        **Definition:** Lauf auf der Außenkante
-
-        **Verwendungsbeispiel für ›auswärts‹:** „Beim Dreierschritt vorwärts auswärts
-        erfolgt der Einlauf Lva, linker Arm und linke Körperseite vorn.“
-        """)
-
-        st.markdown("""
-        | Zone | Inhalt im Artikel „auswärts“ |
-        | --- | --- |
-        | **🔗 Bedeutungsverwandte Wörter** | Außenkante |
-        """)
+        artikel_tabelle([
+            ("Stichwort", "auswärts"),
+            ("Übersetzung", "наружу, на наружном ребре"),
+            ("Aussprache 🔊", "🔊 auswärts.mp3"),
+            ("📊 Grammatik / Form", "Adverb"),
+            ("ℹ️ Zusätzliche Informationen (Beispiele etc.)",
+                "<b>Definition:</b> Lauf auf der Außenkante<br><br>"
+                "<b>Verwendungsbeispiel für ›auswärts‹:</b> „Beim Dreierschritt vorwärts "
+                "auswärts erfolgt der Einlauf Lva, linker Arm und linke Körperseite vorn.“"),
+            ("🔗 Bedeutungsverwandte Wörter", "Außenkante"),
+        ])
 
     with st.expander("3️⃣ Beispiel 4: Adjektiv — „dreifach“"):
-        st.markdown("""
-        | Zone | Inhalt im Artikel „dreifach“ |
-        | --- | --- |
-        | **Stichwort** | dreifach |
-        | **Übersetzung** | тройной, в три оборота |
-        | **Aussprache** 🔊 | 🔊 dreifach.mp3 |
-        """)
-
-        st.markdown("""
-        📊 **Grammatik / Form**
-
-        Adjektiv
-        """)
-
-        st.markdown("""
-        ℹ️ **Zusätzliche Informationen (Beispiele etc.)**
-
-        **Definition:** mit 3 Umdrehungen
-
-        **Verwendungsbeispiel für ›dreifach‹:** „Wer den dreifachen Axel beherrscht,
-        sollte auch Flughöhe und Drehfähigkeit zur Ausführung des vierfachen Toeloops
-        haben.“
-        """)
+        artikel_tabelle([
+            ("Stichwort", "dreifach"),
+            ("Übersetzung", "тройной, в три оборота"),
+            ("Aussprache 🔊", "🔊 dreifach.mp3"),
+            ("📊 Grammatik / Form", "Adjektiv"),
+            ("ℹ️ Zusätzliche Informationen (Beispiele etc.)",
+                "<b>Definition:</b> mit 3 Umdrehungen<br><br>"
+                "<b>Verwendungsbeispiel für ›dreifach‹:</b> „Wer den dreifachen Axel "
+                "beherrscht, sollte auch Flughöhe und Drehfähigkeit zur Ausführung des "
+                "vierfachen Toeloops haben.“"),
+        ])
 
     with st.expander("✅ Beispiel 5: partizipiales Adjektiv — „gestanden“"):
-        st.markdown("""
-        | Zone | Inhalt im Artikel „gestanden“ |
-        | --- | --- |
-        | **Stichwort** | gestanden |
-        | **Übersetzung** | выстоянный, получившийся (прыжок) |
-        | **Aussprache** 🔊 | 🔊 gestanden.mp3 |
-        """)
-
-        st.markdown("""
-        📊 **Grammatik / Form**
-
-        partizipiales Adjektiv, pp.
-        """)
-
-        st.markdown("""
-        ℹ️ **Zusätzliche Informationen (Beispiele etc.)**
-
-        **Definition:** die Landung auf einem Fuß durchgeführt ist
-
-        **Verwendungsbeispiel für ›gestanden‹:** „Nachdem ich den Vierfach-Lutz und den
-        Vierfach-Flip gestanden und den Dreifach-Axel gemacht hatte – das waren die drei
-        wichtigsten Elemente – habe ich beim Rittberger ein wenig die Konzentration
-        verloren.“
-        """)
+        artikel_tabelle([
+            ("Stichwort", "gestanden"),
+            ("Übersetzung", "выстоянный, получившийся (прыжок)"),
+            ("Aussprache 🔊", "🔊 gestanden.mp3"),
+            ("📊 Grammatik / Form", "partizipiales Adjektiv, pp."),
+            ("ℹ️ Zusätzliche Informationen (Beispiele etc.)",
+                "<b>Definition:</b> die Landung auf einem Fuß durchgeführt ist<br><br>"
+                "<b>Verwendungsbeispiel für ›gestanden‹:</b> „Nachdem ich den Vierfach-Lutz "
+                "und den Vierfach-Flip gestanden und den Dreifach-Axel gemacht hatte – das "
+                "waren die drei wichtigsten Elemente – habe ich beim Rittberger ein wenig "
+                "die Konzentration verloren.“"),
+        ])
 
     st.subheader("Verwendete Markierungen")
 
@@ -267,153 +226,82 @@ with tab_ru:
     """)
 
     with st.expander("🧊 Пример 1: Substantiv — «Axel»", expanded=True):
-        st.markdown("""
-        | Зона | Содержание в статье «Axel» |
-        | --- | --- |
-        | **Stichwort** | Axel, der |
-        | **Übersetzung** | аксель |
-        | **Aussprache** 🔊 | 🔊 axel.mp3 |
-        """)
-
-        st.markdown("""
-        📊 **Grammatik / Form**
-
-        der Axel: Substantiv (Maskulinum)
-        """)
-
-        st.markdown("""
-        | Kasus | Sing. | Pl. |
-        | --- | --- | --- |
-        | **Nom.** | der Axel | die Axel |
-        | **Gen.** | des Axels | der Axel |
-        | **Dat.** | dem Axel | den Axeln |
-        | **Akk.** | den Axel | die Axel |
-        """)
-
-        st.markdown("""
-        ℹ️ **Zusätzliche Informationen (Beispiele etc.)**
-
-        **Definition:** von der Außenkante des linken Fußes vorwärts ausgeführter Sprung,
-        bei dem der Läufer bzw. die Läuferin nach einer Umdrehung rückwärtslaufend mit der
-        Außenkante des rechten Fußes wieder aufsetzt
-
-        **Herkunft:** nach dem norwegischen Eiskunstläufer Axel Paulsen
-
-        **Verwendungsbeispiel für ›Axel‹:** „Bis heute gilt der Axel als der schwierigste
-        aller Grundsprünge.“
-        """)
-
-        st.markdown("""
-        | Зона | Содержание в статье «Axel» |
-        | --- | --- |
-        | **🔗 Bedeutungsverwandte Wörter** | Doppelaxel, Dreifachaxel, Vierfachaxel |
-        | **🖼️ Illustration** | axel.jpg |
-        """)
+        artikel_tabelle([
+            ("Stichwort", "Axel, der"),
+            ("Übersetzung", "аксель"),
+            ("Aussprache 🔊", "🔊 axel.mp3"),
+            ("📊 Grammatik / Form",
+                "der Axel: Substantiv (Maskulinum)"
+                "<table class=\"dekl\">"
+                "<tr><th>Kasus</th><th>Sing.</th><th>Pl.</th></tr>"
+                "<tr><td><b>Nom.</b></td><td>der Axel</td><td>die Axel</td></tr>"
+                "<tr><td><b>Gen.</b></td><td>des Axels</td><td>der Axel</td></tr>"
+                "<tr><td><b>Dat.</b></td><td>dem Axel</td><td>den Axeln</td></tr>"
+                "<tr><td><b>Akk.</b></td><td>den Axel</td><td>die Axel</td></tr>"
+                "</table>"),
+            ("ℹ️ Zusätzliche Informationen (Beispiele etc.)",
+                "<b>Definition:</b> von der Außenkante des linken Fußes vorwärts ausgeführter "
+                "Sprung, bei dem der Läufer bzw. die Läuferin nach einer Umdrehung "
+                "rückwärtslaufend mit der Außenkante des rechten Fußes wieder aufsetzt<br><br>"
+                "<b>Herkunft:</b> nach dem norwegischen Eiskunstläufer Axel Paulsen<br><br>"
+                "<b>Verwendungsbeispiel für ›Axel‹:</b> „Bis heute gilt der Axel als der "
+                "schwierigste aller Grundsprünge.“"),
+            ("🔗 Bedeutungsverwandte Wörter", "Doppelaxel, Dreifachaxel, Vierfachaxel"),
+            ("Illustration", "axel.jpg"),
+        ])
 
     with st.expander("🏃 Пример 2: Verb — «abheben»"):
-        st.markdown("""
-        | Зона | Содержание в статье «abheben» |
-        | --- | --- |
-        | **Stichwort** | abheben |
-        | **Übersetzung** | отрываться от льда |
-        | **Aussprache** 🔊 | 🔊 abheben.mp3 |
-        """)
-
-        st.markdown("""
-        📊 **Grammatik / Form**
-
-        starkes Verb (hebt ab, hob ab, hat abgehoben), vi.
-        """)
-
-        st.markdown("""
-        ℹ️ **Zusätzliche Informationen (Beispiele etc.)**
-
-        **Definition:** sich in die Luft erheben
-
-        **Verwendungsbeispiel für ›abheben‹:** „Durch energische Kniestreckung heben
-        Spitzenschritte vom Eis ab, werden zu Hüpfern oder gar kleinen Sprüngen.“
-        """)
+        artikel_tabelle([
+            ("Stichwort", "abheben"),
+            ("Übersetzung", "отрываться от льда"),
+            ("Aussprache 🔊", "🔊 abheben.mp3"),
+            ("📊 Grammatik / Form", "starkes Verb (hebt ab, hob ab, hat abgehoben), vi."),
+            ("ℹ️ Zusätzliche Informationen (Beispiele etc.)",
+                "<b>Definition:</b> sich in die Luft erheben<br><br>"
+                "<b>Verwendungsbeispiel für ›abheben‹:</b> „Durch energische Kniestreckung "
+                "heben Spitzenschritte vom Eis ab, werden zu Hüpfern oder gar kleinen "
+                "Sprüngen.“"),
+        ])
 
     with st.expander("↔️ Пример 3: Adverb — «auswärts»"):
-        st.markdown("""
-        | Зона | Содержание в статье «auswärts» |
-        | --- | --- |
-        | **Stichwort** | auswärts |
-        | **Übersetzung** | наружу, на наружном ребре |
-        | **Aussprache** 🔊 | 🔊 auswärts.mp3 |
-        """)
-
-        st.markdown("""
-        📊 **Grammatik / Form**
-
-        Adverb
-        """)
-
-        st.markdown("""
-        ℹ️ **Zusätzliche Informationen (Beispiele etc.)**
-
-        **Definition:** Lauf auf der Außenkante
-
-        **Verwendungsbeispiel für ›auswärts‹:** „Beim Dreierschritt vorwärts auswärts
-        erfolgt der Einlauf Lva, linker Arm и linke Körperseite vorn.“
-        """)
-
-        st.markdown("""
-        | Зона | Содержание в статье «auswärts» |
-        | --- | --- |
-        | **🔗 Bedeutungsverwandte Wörter** | Außenkante |
-        """)
+        artikel_tabelle([
+            ("Stichwort", "auswärts"),
+            ("Übersetzung", "наружу, на наружном ребре"),
+            ("Aussprache 🔊", "🔊 auswärts.mp3"),
+            ("📊 Grammatik / Form", "Adverb"),
+            ("ℹ️ Zusätzliche Informationen (Beispiele etc.)",
+                "<b>Definition:</b> Lauf auf der Außenkante<br><br>"
+                "<b>Verwendungsbeispiel für ›auswärts‹:</b> „Beim Dreierschritt vorwärts "
+                "auswärts erfolgt der Einlauf Lva, linker Arm und linke Körperseite vorn.“"),
+            ("🔗 Bedeutungsverwandte Wörter", "Außenkante"),
+        ])
 
     with st.expander("3️⃣ Пример 4: Adjektiv — «dreifach»"):
-        st.markdown("""
-        | Зона | Содержание в статье «dreifach» |
-        | --- | --- |
-        | **Stichwort** | dreifach |
-        | **Übersetzung** | тройной (в три оборота) |
-        | **Aussprache** 🔊 | 🔊 dreifach.mp3 |
-        """)
-
-        st.markdown("""
-        📊 **Grammatik / Form**
-
-        Adjektiv
-        """)
-
-        st.markdown("""
-        ℹ️ **Zusätzliche Informationen (Beispiele etc.)**
-
-        **Definition:** mit 3 Umdrehungen
-
-        **Verwendungsbeispiel für ›dreifach‹:** „Wer den dreifachen Axel beherrscht,
-        sollte auch Flughöhe und Drehfähigkeit zur Ausführung des vierfachen Toeloops
-        haben.“
-        """)
+        artikel_tabelle([
+            ("Stichwort", "dreifach"),
+            ("Übersetzung", "тройной (в три оборота)"),
+            ("Aussprache 🔊", "🔊 dreifach.mp3"),
+            ("📊 Grammatik / Form", "Adjektiv"),
+            ("ℹ️ Zusätzliche Informationen (Beispiele etc.)",
+                "<b>Definition:</b> mit 3 Umdrehungen<br><br>"
+                "<b>Verwendungsbeispiel für ›dreifach‹:</b> „Wer den dreifachen Axel "
+                "beherrscht, sollte auch Flughöhe и Drehfähigkeit zur Ausführung des "
+                "vierfachen Toeloops haben.“"),
+        ])
 
     with st.expander("✅ Пример 5: partizipiales Adjektiv — «gestanden»"):
-        st.markdown("""
-        | Зона | Содержание в статье «gestanden» |
-        | --- | --- |
-        | **Stichwort** | gestanden |
-        | **Übersetzung** | выстоянный, получившийся (прыжок) |
-        | **Aussprache** 🔊 | 🔊 gestanden.mp3 |
-        """)
-
-        st.markdown("""
-        📊 **Grammatik / Form**
-
-        partizipiales Adjektiv, pp.
-        """)
-
-        st.markdown("""
-        ℹ️ **Zusätzliche Informationen (Beispiele etc.)**
-
-        **Definition:** die Landung auf einem Fuß durchgeführt ist
-
-        **Verwendungsbeispiel für ›gestanden‹:** „Nachdem ich den Vierfach-Lutz und den
-        Vierfach-Flip gestanden und den Dreifach-Axel gemacht hatte – das waren die drei
-        wichtigsten Elemente – habe ich beim Rittberger ein wenig die Konzentration
-        verloren.“
-        """)
+        artikel_tabelle([
+            ("Stichwort", "gestanden"),
+            ("Übersetzung", "выстоянный, получившийся (прыжок)"),
+            ("Aussprache 🔊", "🔊 gestanden.mp3"),
+            ("📊 Grammatik / Form", "partizipiales Adjektiv, pp."),
+            ("ℹ️ Zusätzliche Informationen (Beispiele etc.)",
+                "<b>Definition:</b> die Landung auf einem Fuß durchgeführt ist<br><br>"
+                "<b>Verwendungsbeispiel für ›gestanden‹:</b> „Nachdem ich den Vierfach-Lutz "
+                "und den Vierfach-Flip gestanden und den Dreifach-Axel gemacht hatte – das "
+                "waren die drei wichtigsten Elemente – habe ich beim Rittberger ein wenig "
+                "die Konzentration verloren.“"),
+        ])
 
     st.subheader("Используемые пометы")
 
