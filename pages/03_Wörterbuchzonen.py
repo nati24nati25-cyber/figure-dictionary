@@ -102,7 +102,7 @@ with tab_de:
         | --- | --- | --- |
         | 1 | **Stichwort** | auswärts |
         | 2 | **Grammatische Angaben** | Adverb |
-        | 3 | **Übersetzung** | наружу (на наружном ребре) |
+        | 3 | **Übersetzung** | наружу, на наружном ребре |
         | 4 | **Definition** | Lauf auf der Außenkante |
         | 5 | **Verwendungsbeispiel für ›auswärts‹** | „Beim Dreierschritt vorwärts auswärts erfolgt der Einlauf Lva, linker Arm und linke Körperseite vorn.“ |
         | 6 | **Bedeutungsverwandte Wörter** | Außenkante |
@@ -201,7 +201,7 @@ with tab_ru:
         | --- | --- | --- |
         | 1 | **Stichwort** | auswärts |
         | 2 | **Grammatische Angaben** | Adverb |
-        | 3 | **Übersetzung** | наружу (на наружном ребре) |
+        | 3 | **Übersetzung** | наружу, на наружном ребре |
         | 4 | **Definition** | Lauf auf der Außenkante |
         | 5 | **Verwendungsbeispiel für ›auswärts‹** | „Beim Dreierschritt vorwärts auswärts erfolgt der Einlauf Lva, linker Arm und linke Körperseite vorn.“ |
         | 6 | **Bedeutungsverwandte Wörter** | Außenkante |
