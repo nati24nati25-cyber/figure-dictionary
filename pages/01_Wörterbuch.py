@@ -326,44 +326,49 @@ def load_categories(file_path="categories.txt"):
 
 
 @st.cache_data
-def load_abbreviations(file_path="categories.txt"):
+def load_abbreviations(file_path="dictionary_new.txt"):
     abbreviations = []
 
     if not os.path.exists(file_path):
         return abbreviations
+        
+    in_abbreviations_section = False
 
     with open(file_path, "r", encoding="utf-8") as file:
         for line in file:
             line = line.strip()
-            if not line or line.startswith("#"):
+            
+            if not line:
+                continue
+
+            if line.casefold() == "abkürzungen":
+                in_abbreviations_section = True
+                continue
+
+            if not in_abbreviations_section:
                 continue
 
             parts = [part.strip() for part in line.split("|")]
-            if len(parts) < 2 or parts[1] != "Abkürzungen":
+
+            if len(parts) < 2:
                 continue
 
-            left = parts[0]
-            chunks = [chunk.strip() for chunk in left.split(" - ")]
+            abbreviation = parts[0]
+            expansion = parts[1]
 
-            if len(chunks) >= 3:
-                abbreviation = chunks[0]
-                german = " - ".join(chunks[1:-1])
-                translation = chunks[-1]
-            elif len(chunks) == 2:
-                abbreviation, german = chunks
-                translation = ""
-            else:
-                abbreviation, german, translation = left, "", ""
+            if not abbreviation or not expansion:
+                continue
 
             abbreviations.append({
-                "word": german or abbreviation,
+                "word": expansion,
                 "abbr": abbreviation,
                 "grammar": "Abkürzung",
-                "translation": translation,
+                "translation": "",
                 "cases": None,
                 "image": "",
+                "video": "",
                 "sections": {},
-                "cross_refs": [],
+                "cross_refs": [expansion],
                 "is_noun": False,
             })
 
@@ -705,7 +710,9 @@ def show_entry_details(entry, images_dir="images", audio_dir="audio"):
 
     cross_refs = entry.get("cross_refs", [])
 
-    if cross_refs:
+    if abbreviation:
+        st.markdown("### 🔗 Vollständiger Eintrag")
+    else:
         st.markdown("### 🔗 Bedeutungsverwandte Wörter")
 
         st.markdown(
@@ -796,11 +803,11 @@ def open_entry_dialog():
     else:
         st.markdown(f"### **{word}**")
 
-    st.markdown(
-        f"<p style='font-size:20px;'><b>{entry['translation']}</b></p>",
-        unsafe_allow_html=True,
-    )
-
+    if entry.get("translation"):
+        st.markdown(
+            f"<p style='font-size:20px;'><b>{entry['translation']}</b></p>",
+            unsafe_allow_html=True,
+        )
     show_entry_details(entry)
 
 
@@ -826,7 +833,8 @@ def show_card(entry, button_key):
             key=button_key,
             use_container_width=True,
         ):
-            st.session_state["active_entry_key"] = normalize_word(entry["word"])
+            entry_key = abbreviation if abbreviation else entry["word"]
+            st.session_state["active_entry_key"] = normalize_word(entry_key)
             open_entry_dialog()
 
 
@@ -858,7 +866,7 @@ st.title("📖 Deutsch-russisches Wörterbuch der Eiskunstlauf-Terminologie")
 
 try:
     entries = load_dictionary("dictionary_new.txt")
-    entries += load_abbreviations("categories.txt")
+    entries += load_abbreviations("dictionary_new.txt")
     st.success(f"✅ Hochgeladene Einträge: {len(entries)}")
 except FileNotFoundError:
     st.error("❌ Файл dictionary_new.txt не найден!")
