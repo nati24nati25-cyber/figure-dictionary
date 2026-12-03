@@ -106,6 +106,7 @@ with tab_de:
     </div>
     """, unsafe_allow_html=True)
     
+    
     with st.expander("🧊 Beispiel 1: Substantiv — „Axel“", expanded=True):
         artikel_tabelle([
             ("Stichwort", "Axel, der"),
@@ -201,9 +202,11 @@ with tab_de:
     | **partizipiales Adjektiv (pp.)** | Deverbalives Adjektiv (Partizip) | gestanden, getippt, gestreckt, gespreizt, unterrotiert |
     """)
 
-    st.info(
+    st.markdown(
         """
-        <div style="text-align: justify;">
+        <div style="text-align: justify; background-color: rgba(48, 126, 194, 0.08);
+        border: 1px solid rgba(48, 126, 194, 0.4); border-radius: 10px;
+        padding: 1rem 1.25rem;">
         ℹ️ Die Markierungen bilden das <b>tatsächliche System des Wörterbuchs</b> ab:
         bei Substantiven werden Genus und vollständige Deklination erfasst, bei Verben
         der Konjugationstyp (stark/schwach), Transitivität und trennbare Präfixe,
@@ -328,9 +331,11 @@ with tab_ru:
     | **partizipiales Adjektiv (pp.)** | Отглагольное прилагательное (причастие) | gestanden, getippt, gestreckt, gespreizt, unterrotiert |
     """)
 
-    st.info(
+    st.markdown(
         """
-        <div style="text-align: justify;">
+        <div style="text-align: justify; background-color: rgba(48, 126, 194, 0.08);
+        border: 1px solid rgba(48, 126, 194, 0.4); border-radius: 10px;
+        padding: 1rem 1.25rem;">
         ℹ️ Пометы отражают <b>реальную систему, использованную в словаре</b>: для существительных
         фиксируется род и полное склонение, для глаголов — тип спряжения (сильный/слабый),
         переходность и отделяемость приставки, для прилагательных — различие между
