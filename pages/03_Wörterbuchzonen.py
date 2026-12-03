@@ -80,7 +80,7 @@ with tab_de:
         | 4 | **Deklination** | der Axel / des Axels / dem Axel / den Axel; Pl.: die Axel / der Axel / den Axeln / die Axel |
         | 5 | **Definition** | von der Außenkante des linken Fußes vorwärts ausgeführter Sprung, bei dem der Läufer bzw. die Läuferin nach einer Umdrehung rückwärtslaufend mit der Außenkante des rechten Fußes wieder aufsetzt |
         | 6 | **Herkunft** | nach dem norwegischen Eiskunstläufer Axel Paulsen |
-        | 7 | **Beispiel des Gebrauchs** | „Bis heute gilt der Axel als der schwierigste aller Grundsprünge.“ |
+        | 7 | **Verwendungsbeispiel für ›Axel‹** | „Bis heute gilt der Axel als der schwierigste aller Grundsprünge.“ |
         | 8 | **Bedeutungsverwandte Wörter** | Doppelaxel, Dreifachaxel, Vierfachaxel |
         | 9 | **Illustration** |axel.jpg |
         """)
@@ -93,7 +93,7 @@ with tab_de:
         | 2 | **Grammatische Angaben** | starkes Verb (hebt ab, hob ab, hat abgehoben), vi. |
         | 3 | **Übersetzung** | отрываться от льда |
         | 4 | **Definition** | sich in die Luft erheben |
-        | 5 | **Beispiel des Gebrauchs** | „Durch energische Kniestreckung heben Spitzenschritte vom Eis ab, werden zu Hüpfern oder gar kleinen Sprüngen.“ |
+        | 5 | **Verwendungsbeispiel für ›abheben‹** | „Durch energische Kniestreckung heben Spitzenschritte vom Eis ab, werden zu Hüpfern oder gar kleinen Sprüngen.“ |
         """)
 
     with st.expander("↔️ Beispiel 3: Adverb — „auswärts“"):
@@ -104,7 +104,7 @@ with tab_de:
         | 2 | **Grammatische Angaben** | Adverb |
         | 3 | **Übersetzung** | наружу (на наружном ребре) |
         | 4 | **Definition** | Lauf auf der Außenkante |
-        | 5 | **Beispiel des Gebrauchs** | „Beim Dreierschritt vorwärts auswärts erfolgt der Einlauf Lva, linker Arm und linke Körperseite vorn.“ |
+        | 5 | **Verwendungsbeispiel für ›auswärts‹** | „Beim Dreierschritt vorwärts auswärts erfolgt der Einlauf Lva, linker Arm und linke Körperseite vorn.“ |
         | 6 | **Bedeutungsverwandte Wörter** | Außenkante |
         """)
 
@@ -116,7 +116,7 @@ with tab_de:
         | 2 | **Grammatische Angaben** | Adjektiv |
         | 3 | **Übersetzung** | тройной, в три оборота |
         | 4 | **Definition** | mit 3 Umdrehungen |
-        | 5 | **Beispiel des Gebrauchs** | „Wer den dreifachen Axel beherrscht, sollte auch Flughöhe und Drehfähigkeit zur Ausführung des vierfachen Toeloops haben.“ |
+        | 5 | **Verwendungsbeispiel für ›dreifach‹** | „Wer den dreifachen Axel beherrscht, sollte auch Flughöhe und Drehfähigkeit zur Ausführung des vierfachen Toeloops haben.“ |
         """)
 
     with st.expander("✅ Beispiel 5: partizipiales Adjektiv — „gestanden“"):
@@ -127,7 +127,7 @@ with tab_de:
         | 2 | **Grammatische Angaben** | partizipiales Adjektiv, pp. |
         | 3 | **Übersetzung** | выстоянный, получившийся (прыжок) |
         | 4 | **Definition** | die Landung auf einem Fuß durchgeführt ist |
-        | 5 | **Beispiel des Gebrauchs** | „Nachdem ich den Vierfach-Lutz und den Vierfach-Flip gestanden und den Dreifach-Axel gemacht hatte – das waren die drei wichtigsten Elemente – habe ich beim Rittberger ein wenig die Konzentration verloren.“ |
+        | 5 | **Verwendungsbeispiel für ›gestanden‹** | „Nachdem ich den Vierfach-Lutz und den Vierfach-Flip gestanden und den Dreifach-Axel gemacht hatte – das waren die drei wichtigsten Elemente – habe ich beim Rittberger ein wenig die Konzentration verloren.“ |
     
         """)
 
@@ -179,7 +179,7 @@ with tab_ru:
         | 4 | **Deklination** | der Axel / des Axels / dem Axel / den Axel; Pl.: die Axel / der Axel / den Axeln / die Axel |
         | 5 | **Definition** | von der Außenkante des linken Fußes vorwärts ausgeführter Sprung, bei dem der Läufer bzw. die Läuferin nach einer Umdrehung rückwärtslaufend mit der Außenkante des rechten Fußes wieder aufsetzt |
         | 6 | **Herkunft** | nach dem norwegischen Eiskunstläufer Axel Paulsen |
-        | 7 | **Beispiel des Gebrauchs** | „Bis heute gilt der Axel als der schwierigste aller Grundsprünge.“ |
+        | 7 | **Verwendungsbeispiel für ›Axel‹** | „Bis heute gilt der Axel als der schwierigste aller Grundsprünge.“ |
         | 8 | **Bedeutungsverwandte Wörter** | Doppelaxel, Dreifachaxel, Vierfachaxel |
         | 9 | **Illustration** |axel.jpg |
         """)
@@ -192,7 +192,7 @@ with tab_ru:
         | 2 | **Grammatische Angaben** | starkes Verb (hebt ab, hob ab, hat abgehoben), vi. |
         | 3 | **Übersetzung** | отрываться от льда |
         | 4 | **Definition** | sich in die Luft erheben |
-        | 5 | **Beispiel des Gebrauchs** | „Durch energische Kniestreckung heben Spitzenschritte vom Eis ab, werden zu Hüpfern oder gar kleinen Sprüngen.“ |
+        | 5 | **Verwendungsbeispiel für ›abheben‹** | „Durch energische Kniestreckung heben Spitzenschritte vom Eis ab, werden zu Hüpfern oder gar kleinen Sprüngen.“ |
         """)
         
     with st.expander("↔️ Пример 3: Adverb — «auswärts»"):
@@ -203,7 +203,7 @@ with tab_ru:
         | 2 | **Grammatische Angaben** | Adverb |
         | 3 | **Übersetzung** | наружу (на наружном ребре) |
         | 4 | **Definition** | Lauf auf der Außenkante |
-        | 5 | **Beispiel des Gebrauchs** | „Beim Dreierschritt vorwärts auswärts erfolgt der Einlauf Lva, linker Arm und linke Körperseite vorn.“ |
+        | 5 | **Verwendungsbeispiel für ›auswärts‹** | „Beim Dreierschritt vorwärts auswärts erfolgt der Einlauf Lva, linker Arm und linke Körperseite vorn.“ |
         | 6 | **Bedeutungsverwandte Wörter** | Außenkante |
         """)
 
@@ -215,7 +215,7 @@ with tab_ru:
         | 2 | **Grammatische Angaben** | Adjektiv |
         | 3 | **Übersetzung** | тройной (в три оборота) |
         | 4 | **Definition** | mit 3 Umdrehungen |
-        | 5 | **Beispiel des Gebrauchs** | „Wer den dreifachen Axel beherrscht, sollte auch Flughöhe und Drehfähigkeit zur Ausführung des vierfachen Toeloops haben.“ |
+        | 5 | **Verwendungsbeispiel für ›dreifach‹** | „Wer den dreifachen Axel beherrscht, sollte auch Flughöhe und Drehfähigkeit zur Ausführung des vierfachen Toeloops haben.“ |
         """)
 
     with st.expander("✅ Пример 5: partizipiales Adjektiv — «gestanden»"):
@@ -226,7 +226,7 @@ with tab_ru:
         | 2 | **Grammatische Angaben** | partizipiales Adjektiv, pp. |
         | 3 | **Übersetzung** | выстоянный, получившийся (прыжок) |
         | 4 | **Definition** | die Landung auf einem Fuß durchgeführt ist |
-        | 5 | **Beispiel des Gebrauchs** | „Nachdem ich den Vierfach-Lutz und den Vierfach-Flip gestanden und den Dreifach-Axel gemacht hatte – das waren die drei wichtigsten Elemente – habe ich beim Rittberger ein wenig die Konzentration verloren.“ |
+        | 5 | **Verwendungsbeispiel für ›gestanden‹** | „Nachdem ich den Vierfach-Lutz und den Vierfach-Flip gestanden und den Dreifach-Axel gemacht hatte – das waren die drei wichtigsten Elemente – habe ich beim Rittberger ein wenig die Konzentration verloren.“ |
         """)
 
     st.subheader("Используемые пометы")
