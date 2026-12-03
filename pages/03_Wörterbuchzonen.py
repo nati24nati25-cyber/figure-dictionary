@@ -94,16 +94,18 @@ with tab_de:
     st.subheader("Struktur eines Wörterbuchartikels (Zonen)")
 
     st.markdown("""
+    <div style="text-align: justify;">
     Jeder Wörterbuchartikel folgt einem einheitlichen Schema aus einer Abfolge
-    von **Wörterbuchzonen**: Stichwort, Übersetzung, Aussprache 🔊, 📊 Grammatik / Form,
+    von <b>Wörterbuchzonen</b>: Stichwort, Übersetzung, Aussprache 🔊, 📊 Grammatik / Form,
     ℹ️ Zusätzliche Informationen (Beispiele etc.), 🔗 Bedeutungsverwandte Wörter und
     Illustration. Die Zusammensetzung hängt von der Wortart ab: Bei Substantiven enthält
-    der Block **📊 Grammatik / Form** die vollständige Tabelle der Wortbildung (Kasus,
-    Sing., Pl.), bei Verben die drei Stammformen. Die Zonen **Definition**, **Herkunft**
-    und **Verwendungsbeispiel für ›…‹** sind im Block **ℹ️ Zusätzliche Informationen
-    (Beispiele etc.)** zusammengefasst — jede Rubrik beginnt in einer eigenen Zeile.
-    """)
-
+    der Block <b>📊 Grammatik / Form</b> die vollständige Tabelle der Wortbildung (Kasus,
+    Sing., Pl.), bei Verben die drei Stammformen. Die Zonen <b>Definition</b>, <b>Herkunft</b>
+    und <b>Verwendungsbeispiel für ›…‹</b> sind im Block <b>ℹ️ Zusätzliche Informationen
+    (Beispiele etc.)</b> zusammengefasst — jede Rubrik beginnt in einer eigenen Zeile.
+    </div>
+    """, unsafe_allow_html=True)
+    
     with st.expander("🧊 Beispiel 1: Substantiv — „Axel“", expanded=True):
         artikel_tabelle([
             ("Stichwort", "Axel, der"),
@@ -215,16 +217,18 @@ with tab_ru:
     st.subheader("Структура словарной статьи (зоны)")
 
     st.markdown("""
+    <div style="text-align: justify;">
     Каждая словарная статья построена по единой схеме — из последовательности
-    **словарных зон**: Stichwort, Übersetzung, Aussprache 🔊, 📊 Grammatik / Form,
+    <b>словарных зон</b>: Stichwort, Übersetzung, Aussprache 🔊, 📊 Grammatik / Form,
     ℹ️ Zusätzliche Informationen (Beispiele etc.), 🔗 Bedeutungsverwandte Wörter и
     Illustration. Состав зон зависит от части речи: у существительных блок
-    **📊 Grammatik / Form** содержит полную таблицу словоизменения (Kasus, Sing.,
-    Pl.), у глаголов — три основные формы. Зоны **Definition**, **Herkunft** и
-    **Verwendungsbeispiel für ›…‹** объединены в блок **ℹ️ Zusätzliche Informationen
-    (Beispiele etc.)** — каждая рубрика начинается с новой строки.
-    """)
-
+    <b>📊 Grammatik / Form</b> содержит полную таблицу словоизменения (Kasus, Sing.,
+    Pl.), у глаголов — три основные формы. Зоны <b>Definition</b>, <b>Herkunft</b> и
+    <b>Verwendungsbeispiel für ›…‹</b> объединены в блок <b>ℹ️ Zusätzliche Informationen
+    (Beispiele etc.)</b> — каждая рубрика начинается с новой строки.
+    </div>
+    """, unsafe_allow_html=True)
+    
     with st.expander("🧊 Пример 1: Substantiv — «Axel»", expanded=True):
         artikel_tabelle([
             ("Stichwort", "Axel, der"),
