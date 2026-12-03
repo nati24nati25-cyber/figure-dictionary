@@ -202,13 +202,17 @@ with tab_de:
     """)
 
     st.info(
-        "ℹ️ Die Markierungen bilden das **tatsächliche System des Wörterbuchs** ab: "
-        "bei Substantiven werden Genus und vollständige Deklination erfasst, bei Verben "
-        "der Konjugationstyp (stark/schwach), Transitivität und trennbare Präfixe, "
-        "bei Adjektiven der Unterschied zwischen eigentlichen Adjektiven und deverbaliven "
-        "Bildungen (pp.)."
+        """
+        <div style="text-align: justify;">
+        ℹ️ Die Markierungen bilden das <b>tatsächliche System des Wörterbuchs</b> ab:
+        bei Substantiven werden Genus und vollständige Deklination erfasst, bei Verben
+        der Konjugationstyp (stark/schwach), Transitivität und trennbare Präfixe,
+        bei Adjektiven der Unterschied zwischen eigentlichen Adjektiven und deverbaliven
+        Bildungen (pp.).
+        </div>
+        """,
+        unsafe_allow_html=True,
     )
-
 # ===============================================================
 # РУССКАЯ ВЕРСИЯ (вторая)
 # ===============================================================
@@ -325,8 +329,13 @@ with tab_ru:
     """)
 
     st.info(
-        "ℹ️ Пометы отражают **реальную систему, использованную в словаре**: для существительных "
-        "фиксируется род и полное склонение, для глаголов — тип спряжения (сильный/слабый), "
-        "переходность и отделяемость приставки, для прилагательных — различие между "
-        "«настоящими» прилагательными и отглагольными (pp.)."
+        """
+        <div style="text-align: justify;">
+        ℹ️ Пометы отражают <b>реальную систему, использованную в словаре</b>: для существительных
+        фиксируется род и полное склонение, для глаголов — тип спряжения (сильный/слабый),
+        переходность и отделяемость приставки, для прилагательных — различие между
+        «настоящими» прилагательными и отглагольными (pp.).
+        </div>
+        """,
+        unsafe_allow_html=True,
     )
