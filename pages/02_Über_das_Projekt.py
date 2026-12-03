@@ -122,20 +122,7 @@ with tab_de:
         """)
         st.info("Die vollständige Liste der Abhängigkeiten finden Sie in der Datei `requirements.txt` im GitHub-Repository.")
 
-    # -----------------------------------------------------------
-    # Блок 4: Deploy
-    # -----------------------------------------------------------
-    with st.expander("⚠️ Besonderheiten des Deploys (Streamlit)"):
-        st.write("""
-        Die Anwendung wurde mit Streamlit entwickelt. Für einen stabilen Betrieb im Hosting (inkl. Streamlit Cloud)
-        ist eine korrekte Ordnerstruktur im Repository entscheidend:
-        - Die Datendateien (`dictionary_new.txt` usw.) müssen im Wurzelverzeichnis liegen.
-        - Der Ordner `pages` darf nur Seitendateien enthalten.
-        - `st.set_page_config` muss ausschließlich in der Hauptdatei (`Startseite.py`) stehen.
-
-        Für den lokalen Start genügt der Befehl: `streamlit run Startseite.py`.
-        Für einen professionellen Deploy wird die Verpackung in einen Docker-Container (Datei `Dockerfile`) empfohlen.
-        """)
+    # ----------------------------------------------------------
 
 
 # ===============================================================
@@ -204,18 +191,6 @@ with tab_ru:
         st.info("Полный список зависимостей указан в файле `requirements.txt` в репозитории на GitHub.")
 
     # -----------------------------------------------------------
-    # Блок 4: Деплой
-    # -----------------------------------------------------------
-    with st.expander("⚠️ Особенности деплоя (про Streamlit)"):
-        st.write("""
-        Приложение разработано на Streamlit. Для стабильной работы на хостинге (в т.ч. Streamlit Cloud)
-        критически важно корректное размещение файлов в репозитории:
-        - Файлы данных (`dictionary_new.txt` и др.) должны находиться в корне репозитория.
-        - Папка `pages` должна содержать только файлы страниц.
-        - `st.set_page_config` должен быть только в главном файле (`Startseite.py`).
-
-        Для локального запуска достаточно команды: `streamlit run Startseite.py`.
-        Для промышленного деплоя рекомендуется упаковка в Docker-контейнер (файл `Dockerfile` прилагается).
-        """)
+    
 
     
