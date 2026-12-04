@@ -105,12 +105,12 @@ with tab_de:
     st.markdown("""
     <div style="text-align: justify;">
     Jeder Wörterbuchartikel folgt einem einheitlichen Schema aus einer Abfolge
-    von <b>Wörterbuchzonen</b>: Stichwort, Übersetzung, Aussprache 🔊, 📊 Grammatik / Form,
-    ℹ️ Zusätzliche Informationen (Beispiele etc.), 🔗 Bedeutungsverwandte Wörter und
+    von <b>Wörterbuchzonen</b>: Stichwort, Übersetzung, Aussprache, Grammatik / Form,
+    Zusätzliche Informationen (Beispiele etc.), Bedeutungsverwandte Wörter und
     Illustration. Die Zusammensetzung hängt von der Wortart ab: Bei Substantiven enthält
-    der Block <b>📊 Grammatik / Form</b> die vollständige Tabelle der Wortbildung (Kasus,
+    der Block <b>Grammatik / Form</b> die vollständige Tabelle der Wortbildung (Kasus,
     Sing., Pl.), bei Verben die drei Stammformen. Die Zonen <b>Definition</b>, <b>Herkunft</b>
-    und <b>Verwendungsbeispiel für ›…‹</b> sind im Block <b>ℹ️ Zusätzliche Informationen
+    und <b>Verwendungsbeispiel für ›…‹</b> sind im Block <b>Zusätzliche Informationen
     (Beispiele etc.)</b> zusammengefasst — jede Rubrik beginnt in einer eigenen Zeile.
     </div>
     """, unsafe_allow_html=True)
@@ -235,12 +235,12 @@ with tab_ru:
     st.markdown("""
     <div style="text-align: justify;">
     Каждая словарная статья построена по единой схеме — из последовательности
-    <b>словарных зон</b>: Stichwort, Übersetzung, Aussprache 🔊, 📊 Grammatik / Form,
-    ℹ️ Zusätzliche Informationen (Beispiele etc.), 🔗 Bedeutungsverwandte Wörter и
+    <b>словарных зон</b>: Stichwort, Übersetzung, Aussprache, Grammatik / Form,
+    Zusätzliche Informationen (Beispiele etc.), Bedeutungsverwandte Wörter и
     Illustration. Состав зон зависит от части речи: у существительных блок
-    <b>📊 Grammatik / Form</b> содержит полную таблицу словоизменения (Kasus, Sing.,
+    <b>Grammatik / Form</b> содержит полную таблицу словоизменения (Kasus, Sing.,
     Pl.), у глаголов — три основные формы. Зоны <b>Definition</b>, <b>Herkunft</b> и
-    <b>Verwendungsbeispiel für ›…‹</b> объединены в блок <b>ℹ️ Zusätzliche Informationen
+    <b>Verwendungsbeispiel für ›…‹</b> объединены в блок <b>Zusätzliche Informationen
     (Beispiele etc.)</b> — каждая рубрика начинается с новой строки.
     </div>
     """, unsafe_allow_html=True)
