@@ -88,7 +88,7 @@ if lang == "Deutsch":
         ### Willkommen! ⛸️❄️
 
         Ein Projekt für alle, die den Eiskunstlauf auf Deutsch und Russisch
-        verstehen wollen. In diesem Wörterbuch findest du **240 Einträge**
+        verstehen wollen. In diesem Wörterbuch findest du **238 Einträge**
         aus 13 Kategorien — von **Sprüngen** und **Pirouetten** bis zum
         **Richterlexikon** und **Zubehör**. Jedes Wort wird mit Übersetzung
         und Grammatik erklärt.
@@ -100,7 +100,7 @@ else:
         ### Добро пожаловать! ⛸️❄️
 
         Проект для всех, кто хочет понимать фигурное катание на немецком
-        и русском. В словаре **240 записей** в 13 категориях — от **прыжков**
+        и русском. В словаре **238 записей** в 13 категориях — от **прыжков**
         и **вращений** до **судейской терминологии** и **снаряжения**.
         Каждое слово даётся с переводом и грамматикой.
         """
