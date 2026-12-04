@@ -2,7 +2,7 @@
 import streamlit as st
 import base64
 
-# ---------- Фон всей страницы: banner1.jpg (лёд по бокам) ----------
+# ---------- Фон всей страницы: banner1.jpg ----------
 def set_page_background(path):
     try:
         with open(path, "rb") as f:
@@ -20,13 +20,23 @@ def set_page_background(path):
             background-attachment: fixed;
             background-position: center top;
         }}
-        
+
         /* Полупрозрачная подложка под контент, чтобы текст читался даже на узорах льда */
         .block-container {{
             background: rgba(255, 255, 255, 0.85);
             border-radius: 20px;
             padding: 2rem 3rem;
             box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }}
+
+        /* Выравнивание по ширине: абзацы и пункты списков, включая экспандеры */
+        .block-container p, .block-container li {{
+            text-align: justify;
+        }}
+
+        /* Выравнивание текста внутри информационных плашек */
+        [data-testid="stAlert"] p {{
+            text-align: justify;
         }}
         </style>
         """,
@@ -64,9 +74,12 @@ with tab_de:
 
     st.markdown(
         """
+        <div style="text-align: justify;">
         Diese Seite beschreibt die Konzeption des Projekts, die Methodik der Datenerhebung und -verarbeitung
         sowie die praktische Bedeutung des Wörterbuchs für das Übersetzen und die sportliche Lexikographie.
-        """
+        </div>
+        """,
+        unsafe_allow_html=True,
     )
 
     # -----------------------------------------------------------
@@ -134,9 +147,12 @@ with tab_ru:
 
     st.markdown(
         """
+        <div style="text-align: justify;">
         Эта страница раскрывает концепцию проекта, методику сбора и разметки данных,
         а также практическую значимость словаря для сферы переводоведения и спортивной лексикографии.
-        """
+        </div>
+        """,
+        unsafe_allow_html=True,
     )
 
     # -----------------------------------------------------------
@@ -191,6 +207,4 @@ with tab_ru:
         st.info("Полный список зависимостей указан в файле `requirements.txt` в репозитории на GitHub.")
 
     # -----------------------------------------------------------
-    
 
-    
